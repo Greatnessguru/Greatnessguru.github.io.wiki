@@ -1,1 +1,1 @@
-http://Greatnessguru.Github.io/
+http://Greatnessguru.github.io/
