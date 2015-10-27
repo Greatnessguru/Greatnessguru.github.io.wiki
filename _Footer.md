@@ -1,1 +1,1 @@
-http://Greatnessguru.GitHub.io/
+http://Greatnessguru.GitHub.io/ - Eddie Maddox
