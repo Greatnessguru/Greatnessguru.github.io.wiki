@@ -1,4 +1,4 @@
-### Welcome to the Greatnessguru Wiki!
+### Greatnessguru Wiki - Eddie Maddox
 
 [World Community Grid - Greatnessguru]
 (http://join.worldcommunitygrid.org?recruiterId=872066) - You, too, can share/dedicate  
