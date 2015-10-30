@@ -1,5 +1,4 @@
-#### Greatnessguru Wiki - Eddie Maddox
-http://Greatnessguru.GitHub.io/ - Eddie Maddox  
+#### Greatnessguru Wiki - Eddie Maddox - http://Greatnessguru.GitHub.io/
 .  
 [World Community Grid - Greatnessguru]
 (http://join.worldcommunitygrid.org?recruiterId=872066) - You, too, can share/dedicate  
