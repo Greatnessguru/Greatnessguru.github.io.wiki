@@ -1,4 +1,4 @@
-#### Greatnessguru Wiki - Eddie Maddox
+#### Greatnessguru Wiki - Eddie Maddox: Nonprofits, Brainstorm attacks, whatever
 http://Greatnessguru.GitHub.io/ - Eddie Maddox  
 .  
 [World Community Grid - Greatnessguru]
