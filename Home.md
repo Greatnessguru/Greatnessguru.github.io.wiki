@@ -7,5 +7,8 @@ computer/tablet computing capacity for humanitarian research.
 [You, too, can Request a WCG Statistics Badge like the above!]
 (http://www.worldcommunitygrid.org/forums/wcg/viewthread_thread,29840)  
 .  
+"At [Mozilla](https://www.mozilla.org/en-US/), we’re ... working together ...,  
+so people worldwide can be informed contributors and creators of the Web. ..."  
+.  
 Some wonderful and Great, yes, yes, Awesome! content  
 should be here shortly ...  
