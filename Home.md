@@ -5,4 +5,4 @@ should be here shortly ...
   
   
 [World Community Grid](http://join.worldcommunitygrid.org?recruiterId=872066)  
-http://www.wcgsig.com/872066.gif
+![WCG stats, Greatnessguru](http://www.wcgsig.com/872066.gif)
