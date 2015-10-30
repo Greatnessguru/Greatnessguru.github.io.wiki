@@ -1,6 +1,7 @@
 ### Greatnessguru Wiki - Eddie Maddox
-http://Greatnessguru.GitHub.io/ - Eddie Maddox
-
+http://Greatnessguru.GitHub.io/ - Eddie Maddox  
+  
+  
 [World Community Grid - Greatnessguru]
 (http://join.worldcommunitygrid.org?recruiterId=872066) - You, too, can share/dedicate  
 computer/tablet computing capacity for humanitarian research!  
